@@ -1,0 +1,443 @@
+[
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "firstDowns",
+    "statValue": 225
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "firstDownsOpponent",
+    "statValue": 191
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "fourthDownConversions",
+    "statValue": 12
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "fourthDownConversionsOpponent",
+    "statValue": 8
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "fourthDowns",
+    "statValue": 21
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "fourthDownsOpponent",
+    "statValue": 21
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "fumblesLost",
+    "statValue": 10
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "fumblesLostOpponent",
+    "statValue": 6
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "fumblesRecovered",
+    "statValue": 6
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "fumblesRecoveredOpponent",
+    "statValue": 10
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "games",
+    "statValue": 11
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "interceptions",
+    "statValue": 3
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "interceptionsOpponent",
+    "statValue": 11
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "interceptionTDs",
+    "statValue": 1
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "interceptionTDsOpponent",
+    "statValue": 0
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "interceptionYards",
+    "statValue": 116
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "interceptionYardsOpponent",
+    "statValue": 21
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "kickReturns",
+    "statValue": 13
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "kickReturnsOpponent",
+    "statValue": 22
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "kickReturnTDs",
+    "statValue": 0
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "kickReturnTDsOpponent",
+    "statValue": 0
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "kickReturnYards",
+    "statValue": 244
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "kickReturnYardsOpponent",
+    "statValue": 356
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "netPassingYards",
+    "statValue": 3144
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "netPassingYardsOpponent",
+    "statValue": 2215
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "passAttempts",
+    "statValue": 393
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "passAttemptsOpponent",
+    "statValue": 341
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "passCompletions",
+    "statValue": 257
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "passCompletionsOpponent",
+    "statValue": 191
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "passesIntercepted",
+    "statValue": 11
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "passesInterceptedOpponent",
+    "statValue": 3
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "passingTDs",
+    "statValue": 26
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "passingTDsOpponent",
+    "statValue": 14
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "penalties",
+    "statValue": 65
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "penaltiesOpponent",
+    "statValue": 60
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "penaltyYards",
+    "statValue": 562
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "penaltyYardsOpponent",
+    "statValue": 480
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "possessionTime",
+    "statValue": 19015
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "possessionTimeOpponent",
+    "statValue": 20585
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "puntReturns",
+    "statValue": 18
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "puntReturnsOpponent",
+    "statValue": 9
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "puntReturnTDs",
+    "statValue": 0
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "puntReturnTDsOpponent",
+    "statValue": 0
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "puntReturnYards",
+    "statValue": 118
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "puntReturnYardsOpponent",
+    "statValue": -5
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "rushingAttempts",
+    "statValue": 371
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "rushingAttemptsOpponent",
+    "statValue": 379
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "rushingTDs",
+    "statValue": 21
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "rushingTDsOpponent",
+    "statValue": 11
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "rushingYards",
+    "statValue": 1529
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "rushingYardsOpponent",
+    "statValue": 1418
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "sacks",
+    "statValue": 23
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "sacksOpponent",
+    "statValue": 16
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "tacklesForLoss",
+    "statValue": 53
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "tacklesForLossOpponent",
+    "statValue": 65
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "thirdDownConversions",
+    "statValue": 64
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "thirdDownConversionsOpponent",
+    "statValue": 53
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "thirdDowns",
+    "statValue": 157
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "thirdDownsOpponent",
+    "statValue": 160
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "totalYards",
+    "statValue": 4673
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "totalYardsOpponent",
+    "statValue": 3633
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "turnovers",
+    "statValue": 13
+  },
+  {
+    "season": 2026,
+    "team": "Oregon",
+    "conference": "Big Ten",
+    "statName": "turnoversOpponent",
+    "statValue": 17
+  }
+]

@@ -1,0 +1,462 @@
+[
+  {
+    "game_id": 401858529,
+    "rank": 12,
+    "school": "Oregon",
+    "team": "Oregon",
+    "home_away": "away",
+    "points": 45,
+    "passing_yards": "234",
+    "rushing_yards": "188"
+  },
+  {
+    "game_id": 401858529,
+    "rank": null,
+    "school": null,
+    "team": "Michigan State",
+    "home_away": "home",
+    "points": 7,
+    "passing_yards": "120",
+    "rushing_yards": "80"
+  },
+  {
+    "game_id": 401856748,
+    "rank": null,
+    "school": null,
+    "team": "Vanderbilt",
+    "home_away": "away",
+    "points": 27,
+    "passing_yards": "200",
+    "rushing_yards": "178"
+  },
+  {
+    "game_id": 401856748,
+    "rank": 20,
+    "school": "Florida",
+    "team": "Florida",
+    "home_away": "home",
+    "points": 34,
+    "passing_yards": "241",
+    "rushing_yards": "170"
+  },
+  {
+    "game_id": 401856749,
+    "rank": null,
+    "school": null,
+    "team": "Wofford",
+    "home_away": "away",
+    "points": 17,
+    "passing_yards": "206",
+    "rushing_yards": "39"
+  },
+  {
+    "game_id": 401856749,
+    "rank": 22,
+    "school": "Ole Miss",
+    "team": "Ole Miss",
+    "home_away": "home",
+    "points": 59,
+    "passing_yards": "562",
+    "rushing_yards": "227"
+  },
+  {
+    "game_id": 401856866,
+    "rank": null,
+    "school": null,
+    "team": "Kansas",
+    "home_away": "home",
+    "points": 29,
+    "passing_yards": "205",
+    "rushing_yards": "154"
+  },
+  {
+    "game_id": 401856866,
+    "rank": 10,
+    "school": "BYU",
+    "team": "BYU",
+    "home_away": "away",
+    "points": 31,
+    "passing_yards": "173",
+    "rushing_yards": "208"
+  },
+  {
+    "game_id": 401858310,
+    "rank": 8,
+    "school": "Wake Forest",
+    "team": "Wake Forest",
+    "home_away": "away",
+    "points": 50,
+    "passing_yards": "349",
+    "rushing_yards": "258"
+  },
+  {
+    "game_id": 401858310,
+    "rank": null,
+    "school": null,
+    "team": "Georgia Tech",
+    "home_away": "home",
+    "points": 29,
+    "passing_yards": "100",
+    "rushing_yards": "289"
+  },
+  {
+    "game_id": 401858531,
+    "rank": 21,
+    "school": "Ohio State",
+    "team": "Ohio State",
+    "home_away": "away",
+    "points": 28,
+    "passing_yards": "259",
+    "rushing_yards": "76"
+  },
+  {
+    "game_id": 401858531,
+    "rank": 25,
+    "school": "Nebraska",
+    "team": "Nebraska",
+    "home_away": "home",
+    "points": 31,
+    "passing_yards": "200",
+    "rushing_yards": "176"
+  },
+  {
+    "game_id": 401856868,
+    "rank": null,
+    "school": null,
+    "team": "West Virginia",
+    "home_away": "home",
+    "points": 31,
+    "passing_yards": "130",
+    "rushing_yards": "329"
+  },
+  {
+    "game_id": 401856868,
+    "rank": 18,
+    "school": "Houston",
+    "team": "Houston",
+    "home_away": "away",
+    "points": 34,
+    "passing_yards": "268",
+    "rushing_yards": "222"
+  },
+  {
+    "game_id": 401856746,
+    "rank": 6,
+    "school": "Alabama",
+    "team": "Alabama",
+    "home_away": "home",
+    "points": 47,
+    "passing_yards": "290",
+    "rushing_yards": "263"
+  },
+  {
+    "game_id": 401856746,
+    "rank": null,
+    "school": null,
+    "team": "Chattanooga",
+    "home_away": "away",
+    "points": 0,
+    "passing_yards": "59",
+    "rushing_yards": "27"
+  },
+  {
+    "game_id": 401858527,
+    "rank": 13,
+    "school": "Iowa",
+    "team": "Iowa",
+    "home_away": "away",
+    "points": 34,
+    "passing_yards": "138",
+    "rushing_yards": "263"
+  },
+  {
+    "game_id": 401858527,
+    "rank": null,
+    "school": null,
+    "team": "Illinois",
+    "home_away": "home",
+    "points": 17,
+    "passing_yards": "318",
+    "rushing_yards": "28"
+  },
+  {
+    "game_id": 401856754,
+    "rank": 5,
+    "school": "Tennessee",
+    "team": "Tennessee",
+    "home_away": "home",
+    "points": 27,
+    "passing_yards": "105",
+    "rushing_yards": "203"
+  },
+  {
+    "game_id": 401856754,
+    "rank": null,
+    "school": null,
+    "team": "LSU",
+    "home_away": "away",
+    "points": 13,
+    "passing_yards": "222",
+    "rushing_yards": "43"
+  },
+  {
+    "game_id": 401856755,
+    "rank": 3,
+    "school": "Texas",
+    "team": "Texas",
+    "home_away": "home",
+    "points": 45,
+    "passing_yards": "332",
+    "rushing_yards": "116"
+  },
+  {
+    "game_id": 401856755,
+    "rank": null,
+    "school": null,
+    "team": "Arkansas",
+    "home_away": "away",
+    "points": 3,
+    "passing_yards": "253",
+    "rushing_yards": "110"
+  },
+  {
+    "game_id": 401856871,
+    "rank": 11,
+    "school": "Texas Tech",
+    "team": "Texas Tech",
+    "home_away": "away",
+    "points": 20,
+    "passing_yards": "171",
+    "rushing_yards": "231"
+  },
+  {
+    "game_id": 401856871,
+    "rank": null,
+    "school": null,
+    "team": "Baylor",
+    "home_away": "home",
+    "points": 10,
+    "passing_yards": "236",
+    "rushing_yards": "31"
+  },
+  {
+    "game_id": 401858528,
+    "rank": null,
+    "school": null,
+    "team": "Michigan",
+    "home_away": "home",
+    "points": 18,
+    "passing_yards": "127",
+    "rushing_yards": "120"
+  },
+  {
+    "game_id": 401858528,
+    "rank": 9,
+    "school": "UCLA",
+    "team": "UCLA",
+    "home_away": "away",
+    "points": 16,
+    "passing_yards": "189",
+    "rushing_yards": "107"
+  },
+  {
+    "game_id": 401858535,
+    "rank": 24,
+    "school": "Washington",
+    "team": "Washington",
+    "home_away": "home",
+    "points": 27,
+    "passing_yards": "254",
+    "rushing_yards": "189"
+  },
+  {
+    "game_id": 401858535,
+    "rank": 14,
+    "school": "Indiana",
+    "team": "Indiana",
+    "home_away": "away",
+    "points": 24,
+    "passing_yards": "240",
+    "rushing_yards": "152"
+  },
+  {
+    "game_id": 401856752,
+    "rank": null,
+    "school": null,
+    "team": "Texas A&M",
+    "home_away": "away",
+    "points": 7,
+    "passing_yards": "131",
+    "rushing_yards": "54"
+  },
+  {
+    "game_id": 401856752,
+    "rank": 17,
+    "school": "Oklahoma",
+    "team": "Oklahoma",
+    "home_away": "home",
+    "points": 28,
+    "passing_yards": "269",
+    "rushing_yards": "152"
+  },
+  {
+    "game_id": 401858534,
+    "rank": null,
+    "school": null,
+    "team": "Maryland",
+    "home_away": "away",
+    "points": 21,
+    "passing_yards": "251",
+    "rushing_yards": "101"
+  },
+  {
+    "game_id": 401858534,
+    "rank": 15,
+    "school": "USC",
+    "team": "USC",
+    "home_away": "home",
+    "points": 35,
+    "passing_yards": "237",
+    "rushing_yards": "184"
+  },
+  {
+    "game_id": 401856865,
+    "rank": null,
+    "school": null,
+    "team": "Kansas State",
+    "home_away": "home",
+    "points": 28,
+    "passing_yards": "110",
+    "rushing_yards": "239"
+  },
+  {
+    "game_id": 401856865,
+    "rank": 16,
+    "school": "Arizona",
+    "team": "Arizona",
+    "home_away": "away",
+    "points": 35,
+    "passing_yards": "323",
+    "rushing_yards": "86"
+  },
+  {
+    "game_id": 401858302,
+    "rank": 7,
+    "school": "Miami",
+    "team": "Miami",
+    "home_away": "home",
+    "points": 28,
+    "passing_yards": "241",
+    "rushing_yards": "155"
+  },
+  {
+    "game_id": 401858302,
+    "rank": null,
+    "school": null,
+    "team": "Virginia Tech",
+    "home_away": "away",
+    "points": 20,
+    "passing_yards": "168",
+    "rushing_yards": "40"
+  },
+  {
+    "game_id": 401856751,
+    "rank": 23,
+    "school": "Missouri",
+    "team": "Missouri",
+    "home_away": "home",
+    "points": 28,
+    "passing_yards": "314",
+    "rushing_yards": "77"
+  },
+  {
+    "game_id": 401856751,
+    "rank": null,
+    "school": null,
+    "team": "Kentucky",
+    "home_away": "away",
+    "points": 14,
+    "passing_yards": "288",
+    "rushing_yards": "158"
+  },
+  {
+    "game_id": 401856753,
+    "rank": null,
+    "school": null,
+    "team": "South Carolina",
+    "home_away": "home",
+    "points": 6,
+    "passing_yards": "87",
+    "rushing_yards": "131"
+  },
+  {
+    "game_id": 401856753,
+    "rank": 1,
+    "school": "Georgia",
+    "team": "Georgia",
+    "home_away": "away",
+    "points": 34,
+    "passing_yards": "281",
+    "rushing_yards": "140"
+  },
+  {
+    "game_id": 401858306,
+    "rank": null,
+    "school": null,
+    "team": "Pittsburgh",
+    "home_away": "away",
+    "points": 10,
+    "passing_yards": "102",
+    "rushing_yards": "48"
+  },
+  {
+    "game_id": 401858306,
+    "rank": 19,
+    "school": "Louisville",
+    "team": "Louisville",
+    "home_away": "home",
+    "points": 42,
+    "passing_yards": "309",
+    "rushing_yards": "87"
+  },
+  {
+    "game_id": 401858307,
+    "rank": null,
+    "school": null,
+    "team": "SMU",
+    "home_away": "away",
+    "points": 3,
+    "passing_yards": "216",
+    "rushing_yards": "111"
+  },
+  {
+    "game_id": 401858307,
+    "rank": 4,
+    "school": "Notre Dame",
+    "team": "Notre Dame",
+    "home_away": "home",
+    "points": 24,
+    "passing_yards": "312",
+    "rushing_yards": "152"
+  },
+  {
+    "game_id": 401856872,
+    "rank": null,
+    "school": null,
+    "team": "TCU",
+    "home_away": "home",
+    "points": 17,
+    "passing_yards": "106",
+    "rushing_yards": "153"
+  },
+  {
+    "game_id": 401856872,
+    "rank": 2,
+    "school": "Utah",
+    "team": "Utah",
+    "home_away": "away",
+    "points": 38,
+    "passing_yards": "278",
+    "rushing_yards": "143"
+  }
+]

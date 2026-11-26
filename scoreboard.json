@@ -1,0 +1,4144 @@
+[
+  {
+    "id": 401866465,
+    "startDate": "2026-11-17T23:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN2",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "End of 4th quarter.",
+    "venue": {
+      "name": "Waldo Stadium",
+      "city": "Kalamazoo",
+      "state": "MI"
+    },
+    "homeTeam": {
+      "id": 2711,
+      "name": "Western Michigan Broncos",
+      "conference": "Mid-American",
+      "classification": "fbs",
+      "points": 34,
+      "lineScores": [
+        14,
+        17,
+        0,
+        3
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2199,
+      "name": "Eastern Michigan Eagles",
+      "conference": "Mid-American",
+      "classification": "fbs",
+      "points": 27,
+      "lineScores": [
+        7,
+        0,
+        13,
+        7
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 48.2,
+      "description": "Clear",
+      "windSpeed": 3.1,
+      "windDirection": 170
+    },
+    "betting": {
+      "spread": -17.5,
+      "overUnder": 45.5,
+      "homeMoneyline": -675,
+      "awayMoneyline": 475
+    }
+  },
+  {
+    "id": 401866464,
+    "startDate": "2026-11-18T00:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "CBSSN",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "End of 4th quarter.",
+    "venue": {
+      "name": "Peden Stadium",
+      "city": "Athens",
+      "state": "OH"
+    },
+    "homeTeam": {
+      "id": 195,
+      "name": "Ohio Bobcats",
+      "conference": "Mid-American",
+      "classification": "fbs",
+      "points": 35,
+      "lineScores": [
+        7,
+        7,
+        0,
+        21
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2050,
+      "name": "Ball State Cardinals",
+      "conference": "Mid-American",
+      "classification": "fbs",
+      "points": 28,
+      "lineScores": [
+        3,
+        17,
+        0,
+        8
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 38.8,
+      "description": "Clear",
+      "windSpeed": 0,
+      "windDirection": 0
+    },
+    "betting": {
+      "spread": -10,
+      "overUnder": 49.5,
+      "homeMoneyline": -440,
+      "awayMoneyline": 340
+    }
+  },
+  {
+    "id": 401866466,
+    "startDate": "2026-11-18T00:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPNU",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(01:11) Kneel down by Miami (OH) at KSU15 for loss of 1 yard",
+    "venue": {
+      "name": "Dix Stadium",
+      "city": "Kent",
+      "state": "OH"
+    },
+    "homeTeam": {
+      "id": 2309,
+      "name": "Kent State Golden Flashes",
+      "conference": "Mid-American",
+      "classification": "fbs",
+      "points": 3,
+      "lineScores": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 193,
+      "name": "Miami (OH) RedHawks",
+      "conference": "Mid-American",
+      "classification": "fbs",
+      "points": 20,
+      "lineScores": [
+        13,
+        0,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 38.1,
+      "description": "Clear",
+      "windSpeed": 0,
+      "windDirection": 0
+    },
+    "betting": {
+      "spread": 8.5,
+      "overUnder": 46,
+      "homeMoneyline": 290,
+      "awayMoneyline": -370
+    }
+  },
+  {
+    "id": 401866467,
+    "startDate": "2026-11-19T00:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "CBSSN",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:11) Shotgun #16 L.Inagawa pass incomplete short middle to #85 D.Alsup thrown to UMass36",
+    "venue": {
+      "name": "Warren McGuirk Alumni Stadium",
+      "city": "Hadley",
+      "state": "MA"
+    },
+    "homeTeam": {
+      "id": 113,
+      "name": "Massachusetts Minutemen",
+      "conference": "Mid-American",
+      "classification": "fbs",
+      "points": 33,
+      "lineScores": [
+        17,
+        9,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2006,
+      "name": "Akron Zips",
+      "conference": "Mid-American",
+      "classification": "fbs",
+      "points": 34,
+      "lineScores": [
+        7,
+        10,
+        14,
+        3
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 50.5,
+      "description": "Fair",
+      "windSpeed": 4.7,
+      "windDirection": 200
+    },
+    "betting": {
+      "spread": -3,
+      "overUnder": 46.5,
+      "homeMoneyline": -168,
+      "awayMoneyline": 143
+    }
+  },
+  {
+    "id": 401866469,
+    "startDate": "2026-11-19T00:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPNU",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:50) Shotgun #45 J.Stapleton rush middle for 8 yards gain to the BUF13 (#1 S.Brown)",
+    "venue": {
+      "name": "UB Stadium",
+      "city": "Amherst",
+      "state": "NY"
+    },
+    "homeTeam": {
+      "id": 2084,
+      "name": "Buffalo Bulls",
+      "conference": "Mid-American",
+      "classification": "fbs",
+      "points": 40,
+      "lineScores": [
+        3,
+        17,
+        13,
+        7
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2117,
+      "name": "Central Michigan Chippewas",
+      "conference": "Mid-American",
+      "classification": "fbs",
+      "points": 21,
+      "lineScores": [
+        7,
+        7,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 43.3,
+      "description": "Fair",
+      "windSpeed": 5.8,
+      "windDirection": 200
+    },
+    "betting": {
+      "spread": -2.5,
+      "overUnder": 47,
+      "homeMoneyline": -132,
+      "awayMoneyline": 112
+    }
+  },
+  {
+    "id": 401862830,
+    "startDate": "2026-11-20T00:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(T. Bauchiero KICK)",
+    "venue": {
+      "name": "Lincoln Financial Field",
+      "city": "Philadelphia",
+      "state": "PA"
+    },
+    "homeTeam": {
+      "id": 218,
+      "name": "Temple Owls",
+      "conference": "American Athletic",
+      "classification": "fbs",
+      "points": 27,
+      "lineScores": [
+        7,
+        3,
+        14,
+        3
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 242,
+      "name": "Rice Owls",
+      "conference": "American Athletic",
+      "classification": "fbs",
+      "points": 31,
+      "lineScores": [
+        0,
+        7,
+        7,
+        17
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 55,
+      "description": "Clear",
+      "windSpeed": 3.1,
+      "windDirection": 230
+    },
+    "betting": {
+      "spread": -3,
+      "overUnder": 52,
+      "homeMoneyline": -178,
+      "awayMoneyline": 153
+    }
+  },
+  {
+    "id": 401856869,
+    "startDate": "2026-11-20T23:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "FS1",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(01:00) No Huddle-Shotgun #35 A.Addae rush right for 6 yards gain to the UCF15 (#40 L.Kalsbeck)",
+    "venue": {
+      "name": "FBC Mortgage Stadium",
+      "city": "Orlando",
+      "state": "FL"
+    },
+    "homeTeam": {
+      "id": 2116,
+      "name": "UCF Knights",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 48,
+      "lineScores": [
+        3,
+        21,
+        7,
+        17
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 66,
+      "name": "Iowa State Cyclones",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 17,
+      "lineScores": [
+        3,
+        7,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 72.1,
+      "description": "Fog",
+      "windSpeed": 8.1,
+      "windDirection": 150
+    },
+    "betting": {
+      "spread": 1.5,
+      "overUnder": 50,
+      "homeMoneyline": -132,
+      "awayMoneyline": 112
+    }
+  },
+  {
+    "id": 401858303,
+    "startDate": "2026-11-21T00:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:20) No Huddle-Shotgun #2 W.Eget pass intercepted by #22 C.Myrick at DUKE47 #22 C.Myrick return 2 yards to the DUKE45, End Of Play",
+    "venue": {
+      "name": "Wallace Wade Stadium",
+      "city": "Durham",
+      "state": "NC"
+    },
+    "homeTeam": {
+      "id": 150,
+      "name": "Duke Blue Devils",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 10,
+      "lineScores": [
+        0,
+        0,
+        7,
+        3
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 228,
+      "name": "Clemson Tigers",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 20,
+      "lineScores": [
+        0,
+        3,
+        7,
+        10
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 52.3,
+      "description": "Cloudy",
+      "windSpeed": 1.9,
+      "windDirection": 50
+    },
+    "betting": {
+      "spread": -11.5,
+      "overUnder": 41,
+      "homeMoneyline": -490,
+      "awayMoneyline": 370
+    }
+  },
+  {
+    "id": 401866468,
+    "startDate": "2026-11-21T00:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN2",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(01:21) No Huddle-Shotgun #22 C.Miller rush right for 3 yards gain to the BGSU36 (#26 J.Andrews; #54 D.Garner)",
+    "venue": {
+      "name": "Glass Bowl",
+      "city": "Toledo",
+      "state": "OH"
+    },
+    "homeTeam": {
+      "id": 2649,
+      "name": "Toledo Rockets",
+      "conference": "Mid-American",
+      "classification": "fbs",
+      "points": 19,
+      "lineScores": [
+        6,
+        10,
+        0,
+        3
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 189,
+      "name": "Bowling Green Falcons",
+      "conference": "Mid-American",
+      "classification": "fbs",
+      "points": 0,
+      "lineScores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 46.6,
+      "description": "Clear",
+      "windSpeed": 1.2,
+      "windDirection": 110
+    },
+    "betting": {
+      "spread": -17,
+      "overUnder": 46,
+      "homeMoneyline": -725,
+      "awayMoneyline": 500
+    }
+  },
+  {
+    "id": 401858529,
+    "startDate": "2026-11-21T01:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "Fox",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(G. Hurych KICK)",
+    "venue": {
+      "name": "Spartan Stadium",
+      "city": "East Lansing",
+      "state": "MI"
+    },
+    "homeTeam": {
+      "id": 127,
+      "name": "Michigan State Spartans",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 7,
+      "lineScores": [
+        0,
+        0,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2483,
+      "name": "Oregon Ducks",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 45,
+      "lineScores": [
+        7,
+        10,
+        14,
+        14
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 54,
+      "description": "Clear",
+      "windSpeed": 4.3,
+      "windDirection": 160
+    },
+    "betting": {
+      "spread": 19.5,
+      "overUnder": 42.5,
+      "homeMoneyline": 460,
+      "awayMoneyline": -625
+    }
+  },
+  {
+    "id": 401864545,
+    "startDate": "2026-11-21T01:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "CW",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(01:21) Kneel down by Air Force at AF50 for loss of 2 yards",
+    "venue": {
+      "name": "Falcon Stadium",
+      "city": "Colorado Springs",
+      "state": "CO"
+    },
+    "homeTeam": {
+      "id": 2005,
+      "name": "Air Force Falcons",
+      "conference": "Mountain West",
+      "classification": "fbs",
+      "points": 52,
+      "lineScores": [
+        14,
+        14,
+        17,
+        7
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2638,
+      "name": "UTEP Miners",
+      "conference": "Mountain West",
+      "classification": "fbs",
+      "points": 3,
+      "lineScores": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 50.9,
+      "description": "Clear",
+      "windSpeed": 6.8,
+      "windDirection": 250
+    },
+    "betting": {
+      "spread": -22.5,
+      "overUnder": 48.5,
+      "homeMoneyline": -1900,
+      "awayMoneyline": 975
+    }
+  },
+  {
+    "id": 401864542,
+    "startDate": "2026-11-21T02:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "FS1",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:59) Shotgun #21 K.Sibley rush middle for 3 yards gain to the WYO26 (#26 G.Rutherford), 1ST DOWN",
+    "venue": {
+      "name": "War Memorial Stadium",
+      "city": "Laramie",
+      "state": "WY"
+    },
+    "homeTeam": {
+      "id": 2751,
+      "name": "Wyoming Cowboys",
+      "conference": "Mountain West",
+      "classification": "fbs",
+      "points": 17,
+      "lineScores": [
+        0,
+        7,
+        0,
+        10
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 167,
+      "name": "New Mexico Lobos",
+      "conference": "Mountain West",
+      "classification": "fbs",
+      "points": 24,
+      "lineScores": [
+        10,
+        7,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 28.2,
+      "description": "Clear",
+      "windSpeed": 8.1,
+      "windDirection": 240
+    },
+    "betting": {
+      "spread": 10.5,
+      "overUnder": 38,
+      "homeMoneyline": 250,
+      "awayMoneyline": -300
+    }
+  },
+  {
+    "id": 401856748,
+    "startDate": "2026-11-21T17:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "SEC Network",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:16) Kneel down by #12 A.Philo at FLA50 for loss of 2 yards",
+    "venue": {
+      "name": "Ben Hill Griffin Stadium",
+      "city": "Gainesville",
+      "state": "FL"
+    },
+    "homeTeam": {
+      "id": 57,
+      "name": "Florida Gators",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 34,
+      "lineScores": [
+        3,
+        14,
+        7,
+        10
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 238,
+      "name": "Vanderbilt Commodores",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 27,
+      "lineScores": [
+        3,
+        21,
+        0,
+        3
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 68,
+      "description": "Cloudy",
+      "windSpeed": 5,
+      "windDirection": 190
+    },
+    "betting": {
+      "spread": -13.5,
+      "overUnder": 47.5,
+      "homeMoneyline": -550,
+      "awayMoneyline": 410
+    }
+  },
+  {
+    "id": 401856749,
+    "startDate": "2026-11-21T17:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "SECN+",
+    "neutralSite": false,
+    "conferenceGame": false,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "End of 4th quarter.",
+    "venue": {
+      "name": "Vaught-Hemingway Stadium",
+      "city": "Oxford",
+      "state": "MS"
+    },
+    "homeTeam": {
+      "id": 145,
+      "name": "Ole Miss Rebels",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 59,
+      "lineScores": [
+        21,
+        28,
+        7,
+        3
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2747,
+      "name": "Wofford Terriers",
+      "conference": "Southern",
+      "classification": "fcs",
+      "points": 17,
+      "lineScores": [
+        0,
+        3,
+        14,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 69.6,
+      "description": "Fair",
+      "windSpeed": 2.5,
+      "windDirection": 180
+    },
+    "betting": {
+      "spread": -50,
+      "overUnder": 60,
+      "homeMoneyline": null,
+      "awayMoneyline": null
+    }
+  },
+  {
+    "id": 401856866,
+    "startDate": "2026-11-21T17:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ABC",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": null,
+    "venue": {
+      "name": "Memorial Stadium",
+      "city": "Lawrence",
+      "state": "KS"
+    },
+    "homeTeam": {
+      "id": 2305,
+      "name": "Kansas Jayhawks",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 29,
+      "lineScores": [
+        3,
+        3,
+        0,
+        10,
+        13
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 252,
+      "name": "BYU Cougars",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 31,
+      "lineScores": [
+        0,
+        3,
+        13,
+        0,
+        15
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 65.8,
+      "description": "Cloudy",
+      "windSpeed": 10.6,
+      "windDirection": 200
+    },
+    "betting": {
+      "spread": 5,
+      "overUnder": 46.5,
+      "homeMoneyline": 185,
+      "awayMoneyline": -225
+    }
+  },
+  {
+    "id": 401856867,
+    "startDate": "2026-11-21T17:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:39) No Huddle-Shotgun #16 I.Wilson pass intercepted by #8 K.Worthy at COL42, End Of Play",
+    "venue": {
+      "name": "Nippert Stadium",
+      "city": "Cincinnati",
+      "state": "OH"
+    },
+    "homeTeam": {
+      "id": 2132,
+      "name": "Cincinnati Bearcats",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 35,
+      "lineScores": [
+        14,
+        7,
+        14,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 38,
+      "name": "Colorado Buffaloes",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 28,
+      "lineScores": [
+        7,
+        7,
+        14,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 58.3,
+      "description": "Clear",
+      "windSpeed": 3.4,
+      "windDirection": 146
+    },
+    "betting": {
+      "spread": -3,
+      "overUnder": 56.5,
+      "homeMoneyline": -178,
+      "awayMoneyline": 153
+    }
+  },
+  {
+    "id": 401858309,
+    "startDate": "2026-11-21T17:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ACC Network",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "No Huddle-Shotgun #17 R.Belin pass incomplete, Spike",
+    "venue": {
+      "name": "Alumni Stadium (Chestnut Hill, MA)",
+      "city": "Chestnut Hill",
+      "state": "MA"
+    },
+    "homeTeam": {
+      "id": 103,
+      "name": "Boston College Eagles",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 27,
+      "lineScores": [
+        7,
+        6,
+        7,
+        7
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 183,
+      "name": "Syracuse Orange",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 15,
+      "lineScores": [
+        3,
+        0,
+        6,
+        6
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 56.7,
+      "description": "Fair",
+      "windSpeed": 2.5,
+      "windDirection": 110
+    },
+    "betting": {
+      "spread": 3,
+      "overUnder": 52.5,
+      "homeMoneyline": 132,
+      "awayMoneyline": -155
+    }
+  },
+  {
+    "id": 401858310,
+    "startDate": "2026-11-21T17:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:43) Kneel down by #6 S.Pizzella at GT 35 for loss of 1 yard",
+    "venue": {
+      "name": "Bobby Dodd Stadium",
+      "city": "Atlanta",
+      "state": "GA"
+    },
+    "homeTeam": {
+      "id": 59,
+      "name": "Georgia Tech Yellow Jackets",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 29,
+      "lineScores": [
+        0,
+        7,
+        15,
+        7
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 154,
+      "name": "Wake Forest Demon Deacons",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 50,
+      "lineScores": [
+        15,
+        21,
+        14,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 54.9,
+      "description": "Cloudy",
+      "windSpeed": 2.5,
+      "windDirection": 340
+    },
+    "betting": {
+      "spread": 22,
+      "overUnder": 56,
+      "homeMoneyline": 850,
+      "awayMoneyline": -1500
+    }
+  },
+  {
+    "id": 401858530,
+    "startDate": "2026-11-21T17:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "FS1",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": null,
+    "venue": {
+      "name": "Huntington Bank Stadium",
+      "city": "Minneapolis",
+      "state": "MN"
+    },
+    "homeTeam": {
+      "id": 135,
+      "name": "Minnesota Golden Gophers",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 20,
+      "lineScores": [
+        0,
+        0,
+        14,
+        6
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 77,
+      "name": "Northwestern Wildcats",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 17,
+      "lineScores": [
+        0,
+        7,
+        3,
+        7
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 52.2,
+      "description": "Light Rain",
+      "windSpeed": 5,
+      "windDirection": 280
+    },
+    "betting": {
+      "spread": 3,
+      "overUnder": 41.5,
+      "homeMoneyline": 138,
+      "awayMoneyline": -163
+    }
+  },
+  {
+    "id": 401858531,
+    "startDate": "2026-11-21T17:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "Fox | ERADM",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(01:10) No Huddle-Shotgun #10 A.Colandrea rush left for 6 yards gain to the NEB49 (#8 J.McClain), 1ST DOWN",
+    "venue": {
+      "name": "Memorial Stadium (Lincoln, NE)",
+      "city": "Lincoln",
+      "state": "NE"
+    },
+    "homeTeam": {
+      "id": 158,
+      "name": "Nebraska Cornhuskers",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 31,
+      "lineScores": [
+        7,
+        14,
+        0,
+        10
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 194,
+      "name": "Ohio State Buckeyes",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 28,
+      "lineScores": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 50.2,
+      "description": "Rain",
+      "windSpeed": 9.3,
+      "windDirection": 350
+    },
+    "betting": {
+      "spread": 3.5,
+      "overUnder": 42,
+      "homeMoneyline": 125,
+      "awayMoneyline": -145
+    }
+  },
+  {
+    "id": 401858533,
+    "startDate": "2026-11-21T17:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "NBC",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:40) Shotgun #8 D.Adams rush middle for 2 yards loss to the PUR44, End Of Play",
+    "venue": {
+      "name": "Ross-Ade Stadium",
+      "city": "West Lafayette",
+      "state": "IN"
+    },
+    "homeTeam": {
+      "id": 2509,
+      "name": "Purdue Boilermakers",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 10,
+      "lineScores": [
+        0,
+        10,
+        0,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 275,
+      "name": "Wisconsin Badgers",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 42,
+      "lineScores": [
+        14,
+        7,
+        7,
+        14
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 64.8,
+      "description": "Clear",
+      "windSpeed": 2.5,
+      "windDirection": 174
+    },
+    "betting": {
+      "spread": 4.5,
+      "overUnder": 46.5,
+      "homeMoneyline": 180,
+      "awayMoneyline": -220
+    }
+  },
+  {
+    "id": 401862831,
+    "startDate": "2026-11-21T17:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "CBSSN",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:39) Kneel down by #9 E.Williams at Army47 for loss of 3 yards",
+    "venue": {
+      "name": "Michie Stadium",
+      "city": "West Point",
+      "state": "NY"
+    },
+    "homeTeam": {
+      "id": 349,
+      "name": "Army Black Knights",
+      "conference": "American Athletic",
+      "classification": "fbs",
+      "points": 6,
+      "lineScores": [
+        0,
+        3,
+        0,
+        3
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 151,
+      "name": "East Carolina Pirates",
+      "conference": "American Athletic",
+      "classification": "fbs",
+      "points": 10,
+      "lineScores": [
+        0,
+        0,
+        3,
+        7
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 57.7,
+      "description": "Cloudy",
+      "windSpeed": 0,
+      "windDirection": 0
+    },
+    "betting": {
+      "spread": -4.5,
+      "overUnder": 45.5,
+      "homeMoneyline": -200,
+      "awayMoneyline": 170
+    }
+  },
+  {
+    "id": 401862834,
+    "startDate": "2026-11-21T17:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN2",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:10) No Huddle-Shotgun #2 M.Stokes pass incomplete short left",
+    "venue": {
+      "name": "Navy-Marine Corps Memorial Stadium",
+      "city": "Annapolis",
+      "state": "MD"
+    },
+    "homeTeam": {
+      "id": 2426,
+      "name": "Navy Midshipmen",
+      "conference": "American Athletic",
+      "classification": "fbs",
+      "points": 38,
+      "lineScores": [
+        7,
+        10,
+        7,
+        14
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 235,
+      "name": "Memphis Tigers",
+      "conference": "American Athletic",
+      "classification": "fbs",
+      "points": 34,
+      "lineScores": [
+        7,
+        3,
+        17,
+        7
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 57,
+      "description": "Cloudy",
+      "windSpeed": 0,
+      "windDirection": 0
+    },
+    "betting": {
+      "spread": 1.5,
+      "overUnder": 68.5,
+      "homeMoneyline": 140,
+      "awayMoneyline": -165
+    }
+  },
+  {
+    "id": 401862835,
+    "startDate": "2026-11-21T17:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPNU",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "Timeout Tulane, clock 00:05",
+    "venue": {
+      "name": "Yulman Stadium",
+      "city": "New Orleans",
+      "state": "LA"
+    },
+    "homeTeam": {
+      "id": 2655,
+      "name": "Tulane Green Wave",
+      "conference": "American Athletic",
+      "classification": "fbs",
+      "points": 28,
+      "lineScores": [
+        7,
+        7,
+        0,
+        14
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 249,
+      "name": "North Texas Mean Green",
+      "conference": "American Athletic",
+      "classification": "fbs",
+      "points": 24,
+      "lineScores": [
+        14,
+        0,
+        3,
+        7
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 72,
+      "description": "Fair",
+      "windSpeed": 3.7,
+      "windDirection": 20
+    },
+    "betting": {
+      "spread": 7.5,
+      "overUnder": 56.5,
+      "homeMoneyline": 220,
+      "awayMoneyline": -270
+    }
+  },
+  {
+    "id": 401858305,
+    "startDate": "2026-11-21T17:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "CW",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:02) #92 A.Burrell kickoff 46 yards to the UVA19, out of bounds at UVA19",
+    "venue": {
+      "name": "Scott Stadium",
+      "city": "Charlottesville",
+      "state": "VA"
+    },
+    "homeTeam": {
+      "id": 258,
+      "name": "Virginia Cavaliers",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 41,
+      "lineScores": [
+        7,
+        13,
+        7,
+        14
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 153,
+      "name": "North Carolina Tar Heels",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 24,
+      "lineScores": [
+        0,
+        10,
+        0,
+        14
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 64.2,
+      "description": "Cloudy",
+      "windSpeed": 1.9,
+      "windDirection": 50
+    },
+    "betting": {
+      "spread": 1,
+      "overUnder": 42,
+      "homeMoneyline": -105,
+      "awayMoneyline": -115
+    }
+  },
+  {
+    "id": 401856750,
+    "startDate": "2026-11-21T18:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "SECN+",
+    "neutralSite": false,
+    "conferenceGame": false,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:57) Shotgun #22 B.Williams rush middle for 2 yards gain to the State42 (#5 J.Hand; #99 G.Thompson)",
+    "venue": {
+      "name": "Davis Wade Stadium",
+      "city": "Starkville",
+      "state": "MS"
+    },
+    "homeTeam": {
+      "id": 344,
+      "name": "Mississippi State Bulldogs",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 34,
+      "lineScores": [
+        7,
+        13,
+        7,
+        7
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2635,
+      "name": "Tennessee Tech Golden Eagles",
+      "conference": "Southern",
+      "classification": "fcs",
+      "points": 16,
+      "lineScores": [
+        3,
+        7,
+        0,
+        6
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 75.2,
+      "description": "Clear",
+      "windSpeed": 3.7,
+      "windDirection": 150
+    },
+    "betting": {
+      "spread": -29.5,
+      "overUnder": 58.5,
+      "homeMoneyline": null,
+      "awayMoneyline": null
+    }
+  },
+  {
+    "id": 401856868,
+    "startDate": "2026-11-21T18:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "TNT",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:02) #49 J.Dimas field goal attempt from 23 yards GOOD (H: #15 J.Sock, LS: #69 W.Edwards), clock 00:00",
+    "venue": {
+      "name": "Milan Puskar Stadium",
+      "city": "Morgantown",
+      "state": "WV"
+    },
+    "homeTeam": {
+      "id": 277,
+      "name": "West Virginia Mountaineers",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 31,
+      "lineScores": [
+        10,
+        14,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 248,
+      "name": "Houston Cougars",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 34,
+      "lineScores": [
+        14,
+        7,
+        3,
+        10
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 66.6,
+      "description": "Cloudy",
+      "windSpeed": 0,
+      "windDirection": 0
+    },
+    "betting": {
+      "spread": 6.5,
+      "overUnder": 71.5,
+      "homeMoneyline": 225,
+      "awayMoneyline": -275
+    }
+  },
+  {
+    "id": 401871080,
+    "startDate": "2026-11-21T18:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:27) No Huddle-Shotgun #11 B.Glenn pass complete short left to #13 J.Rockwell caught at LU43, for 13 yards to the LU43 (#25 J.Parker), 1ST DOWN",
+    "venue": {
+      "name": "Williams Stadium (VA)",
+      "city": "Lynchburg",
+      "state": "VA"
+    },
+    "homeTeam": {
+      "id": 2335,
+      "name": "Liberty Flames",
+      "conference": "Conference USA",
+      "classification": "fbs",
+      "points": 45,
+      "lineScores": [
+        21,
+        7,
+        7,
+        10
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 98,
+      "name": "Western Kentucky Hilltoppers",
+      "conference": "Conference USA",
+      "classification": "fbs",
+      "points": 14,
+      "lineScores": [
+        0,
+        0,
+        7,
+        7
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 63.1,
+      "description": "Cloudy",
+      "windSpeed": 5.6,
+      "windDirection": 40
+    },
+    "betting": {
+      "spread": -18,
+      "overUnder": 53.5,
+      "homeMoneyline": -850,
+      "awayMoneyline": 575
+    }
+  },
+  {
+    "id": 401856746,
+    "startDate": "2026-11-21T19:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "SECN+",
+    "neutralSite": false,
+    "conferenceGame": false,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "End of 4th quarter.",
+    "venue": {
+      "name": "Bryant-Denny Stadium",
+      "city": "Tuscaloosa",
+      "state": "AL"
+    },
+    "homeTeam": {
+      "id": 333,
+      "name": "Alabama Crimson Tide",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 47,
+      "lineScores": [
+        9,
+        24,
+        7,
+        7
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 236,
+      "name": "Chattanooga Mocs",
+      "conference": "Southern",
+      "classification": "fcs",
+      "points": 0,
+      "lineScores": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 71.8,
+      "description": "Fair",
+      "windSpeed": 6.2,
+      "windDirection": 40
+    },
+    "betting": {
+      "spread": -46.5,
+      "overUnder": 56.5,
+      "homeMoneyline": null,
+      "awayMoneyline": null
+    }
+  },
+  {
+    "id": 401862832,
+    "startDate": "2026-11-21T19:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(01:03) Shotgun #24 J.Cobb rush middle for 1 yard gain to the CLT26 (#0 K.Duhon; #58 T.Rich)",
+    "venue": {
+      "name": "Chapman Stadium",
+      "city": "Tulsa",
+      "state": "OK"
+    },
+    "homeTeam": {
+      "id": 202,
+      "name": "Tulsa Golden Hurricane",
+      "conference": "American Athletic",
+      "classification": "fbs",
+      "points": 42,
+      "lineScores": [
+        0,
+        7,
+        21,
+        14
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2429,
+      "name": "Charlotte 49ers",
+      "conference": "American Athletic",
+      "classification": "fbs",
+      "points": 14,
+      "lineScores": [
+        0,
+        7,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 71.6,
+      "description": "Cloudy",
+      "windSpeed": 9.9,
+      "windDirection": 170
+    },
+    "betting": {
+      "spread": -22.5,
+      "overUnder": 51.5,
+      "homeMoneyline": -1900,
+      "awayMoneyline": 975
+    }
+  },
+  {
+    "id": 401871079,
+    "startDate": "2026-11-21T19:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "Timeout Missouri State, clock 00:49",
+    "venue": {
+      "name": "AmFirst Stadium",
+      "city": "Jacksonville",
+      "state": "AL"
+    },
+    "homeTeam": {
+      "id": 55,
+      "name": "Jacksonville State Gamecocks",
+      "conference": "Conference USA",
+      "classification": "fbs",
+      "points": 25,
+      "lineScores": [
+        0,
+        3,
+        0,
+        22
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2623,
+      "name": "Missouri State Bears",
+      "conference": "Conference USA",
+      "classification": "fbs",
+      "points": 20,
+      "lineScores": [
+        3,
+        10,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 59.9,
+      "description": "Cloudy",
+      "windSpeed": 6.2,
+      "windDirection": 60
+    },
+    "betting": {
+      "spread": -12,
+      "overUnder": 53,
+      "homeMoneyline": -425,
+      "awayMoneyline": 325
+    }
+  },
+  {
+    "id": 401871081,
+    "startDate": "2026-11-21T19:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:14) Kneel down by #16 R.Gagliano at MTSU31 for loss of 1 yard",
+    "venue": {
+      "name": "Elliott T. Bowers Stadium",
+      "city": "Huntsville",
+      "state": "TX"
+    },
+    "homeTeam": {
+      "id": 2534,
+      "name": "Sam Houston Bearkats",
+      "conference": "Conference USA",
+      "classification": "fbs",
+      "points": 28,
+      "lineScores": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2393,
+      "name": "Middle Tennessee Blue Raiders",
+      "conference": "Conference USA",
+      "classification": "fbs",
+      "points": 31,
+      "lineScores": [
+        14,
+        7,
+        10,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 74.8,
+      "description": "Cloudy",
+      "windSpeed": 5,
+      "windDirection": 170
+    },
+    "betting": {
+      "spread": 6,
+      "overUnder": 47.5,
+      "homeMoneyline": 200,
+      "awayMoneyline": -240
+    }
+  },
+  {
+    "id": 401858527,
+    "startDate": "2026-11-21T19:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "BTN",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:34) Kneel down by #9 H.Brown at ILL48 for loss of 1 yard",
+    "venue": {
+      "name": "Memorial Stadium (Champaign, IL)",
+      "city": "Champaign",
+      "state": "IL"
+    },
+    "homeTeam": {
+      "id": 356,
+      "name": "Illinois Fighting Illini",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 17,
+      "lineScores": [
+        3,
+        14,
+        0,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2294,
+      "name": "Iowa Hawkeyes",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 34,
+      "lineScores": [
+        3,
+        14,
+        3,
+        14
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 71.1,
+      "description": "Clear",
+      "windSpeed": 8.7,
+      "windDirection": 190
+    },
+    "betting": {
+      "spread": 8,
+      "overUnder": 42,
+      "homeMoneyline": 210,
+      "awayMoneyline": -250
+    }
+  },
+  {
+    "id": 401862833,
+    "startDate": "2026-11-21T19:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "End of 4th quarter.",
+    "venue": {
+      "name": "FAU Stadium",
+      "city": "Boca Raton",
+      "state": "FL"
+    },
+    "homeTeam": {
+      "id": 2226,
+      "name": "Florida Atlantic Owls",
+      "conference": "American Athletic",
+      "classification": "fbs",
+      "points": 35,
+      "lineScores": [
+        7,
+        13,
+        15,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 58,
+      "name": "South Florida Bulls",
+      "conference": "American Athletic",
+      "classification": "fbs",
+      "points": 14,
+      "lineScores": [
+        0,
+        0,
+        7,
+        7
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 78.8,
+      "description": "Heavy Rain",
+      "windSpeed": 4.3,
+      "windDirection": 100
+    },
+    "betting": {
+      "spread": 2.5,
+      "overUnder": 63,
+      "homeMoneyline": -112,
+      "awayMoneyline": -108
+    }
+  },
+  {
+    "id": 401869929,
+    "startDate": "2026-11-21T19:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": null,
+    "venue": {
+      "name": "Kidd Brewer Stadium",
+      "city": "Boone",
+      "state": "NC"
+    },
+    "homeTeam": {
+      "id": 2026,
+      "name": "App State Mountaineers",
+      "conference": "Sun Belt",
+      "classification": "fbs",
+      "points": 17,
+      "lineScores": [
+        0,
+        7,
+        0,
+        3,
+        7
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2433,
+      "name": "UL Monroe Warhawks",
+      "conference": "Sun Belt",
+      "classification": "fbs",
+      "points": 16,
+      "lineScores": [
+        0,
+        3,
+        0,
+        7,
+        6
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 50.7,
+      "description": "Cloudy",
+      "windSpeed": 12.7,
+      "windDirection": 105
+    },
+    "betting": {
+      "spread": -14,
+      "overUnder": 49.5,
+      "homeMoneyline": -675,
+      "awayMoneyline": 475
+    }
+  },
+  {
+    "id": 401869946,
+    "startDate": "2026-11-21T20:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "Kneel down by #7 L.Winfield at UL26 for loss of 1 yard",
+    "venue": {
+      "name": "Cajun Field",
+      "city": "Lafayette",
+      "state": "LA"
+    },
+    "homeTeam": {
+      "id": 309,
+      "name": "Louisiana Ragin' Cajuns",
+      "conference": "Sun Belt",
+      "classification": "fbs",
+      "points": 38,
+      "lineScores": [
+        7,
+        14,
+        7,
+        10
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 324,
+      "name": "Coastal Carolina Chanticleers",
+      "conference": "Sun Belt",
+      "classification": "fbs",
+      "points": 24,
+      "lineScores": [
+        0,
+        10,
+        0,
+        14
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 79.2,
+      "description": "Cloudy",
+      "windSpeed": 0,
+      "windDirection": 0
+    },
+    "betting": {
+      "spread": -10,
+      "overUnder": 49,
+      "homeMoneyline": -400,
+      "awayMoneyline": 310
+    }
+  },
+  {
+    "id": 401871077,
+    "startDate": "2026-11-21T20:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:26) Kneel down by #4 N.Minicucci at NMSU44 for loss of 1 yard",
+    "venue": {
+      "name": "Aggie Memorial Stadium",
+      "city": "Las Cruces",
+      "state": "NM"
+    },
+    "homeTeam": {
+      "id": 166,
+      "name": "New Mexico State Aggies",
+      "conference": "Conference USA",
+      "classification": "fbs",
+      "points": 30,
+      "lineScores": [
+        3,
+        13,
+        0,
+        14
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 48,
+      "name": "Delaware Blue Hens",
+      "conference": "Conference USA",
+      "classification": "fbs",
+      "points": 42,
+      "lineScores": [
+        7,
+        7,
+        14,
+        14
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 60.8,
+      "description": "Cloudy",
+      "windSpeed": 11.2,
+      "windDirection": 260
+    },
+    "betting": {
+      "spread": 2.5,
+      "overUnder": 53.5,
+      "homeMoneyline": 145,
+      "awayMoneyline": -170
+    }
+  },
+  {
+    "id": 401871078,
+    "startDate": "2026-11-21T20:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "End of 4th quarter.",
+    "venue": {
+      "name": "Fifth Third Stadium",
+      "city": "Kennesaw",
+      "state": "GA"
+    },
+    "homeTeam": {
+      "id": 338,
+      "name": "Kennesaw State Owls",
+      "conference": "Conference USA",
+      "classification": "fbs",
+      "points": 35,
+      "lineScores": [
+        7,
+        14,
+        14,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2229,
+      "name": "Florida International Panthers",
+      "conference": "Conference USA",
+      "classification": "fbs",
+      "points": 24,
+      "lineScores": [
+        7,
+        3,
+        0,
+        14
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 62.2,
+      "description": "Heavy Rain",
+      "windSpeed": 3.1,
+      "windDirection": 70
+    },
+    "betting": {
+      "spread": -2.5,
+      "overUnder": 44.5,
+      "homeMoneyline": -183,
+      "awayMoneyline": 158
+    }
+  },
+  {
+    "id": 401856747,
+    "startDate": "2026-11-21T20:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "SEC Network",
+    "neutralSite": false,
+    "conferenceGame": false,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "End of 4th quarter.",
+    "venue": {
+      "name": "Jordan-Hare Stadium",
+      "city": "Auburn",
+      "state": "AL"
+    },
+    "homeTeam": {
+      "id": 2,
+      "name": "Auburn Tigers",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 59,
+      "lineScores": [
+        14,
+        38,
+        0,
+        7
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2535,
+      "name": "Samford Bulldogs",
+      "conference": "Southern",
+      "classification": "fcs",
+      "points": 17,
+      "lineScores": [
+        3,
+        0,
+        7,
+        7
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 61.3,
+      "description": "Light Rain",
+      "windSpeed": 5,
+      "windDirection": 30
+    },
+    "betting": {
+      "spread": -48.5,
+      "overUnder": 59.5,
+      "homeMoneyline": null,
+      "awayMoneyline": null
+    }
+  },
+  {
+    "id": 401856754,
+    "startDate": "2026-11-21T20:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ABC",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:28) #98 J.Ross punt 44 yards to the LSU04",
+    "venue": {
+      "name": "Neyland Stadium",
+      "city": "Knoxville",
+      "state": "TN"
+    },
+    "homeTeam": {
+      "id": 2633,
+      "name": "Tennessee Volunteers",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 27,
+      "lineScores": [
+        0,
+        10,
+        3,
+        14
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 99,
+      "name": "LSU Tigers",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 13,
+      "lineScores": [
+        6,
+        0,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 69.6,
+      "description": "Cloudy",
+      "windSpeed": 0,
+      "windDirection": 0
+    },
+    "betting": {
+      "spread": 1.5,
+      "overUnder": 46.5,
+      "homeMoneyline": -108,
+      "awayMoneyline": -112
+    }
+  },
+  {
+    "id": 401856755,
+    "startDate": "2026-11-21T20:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN | Disney+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "End of 4th quarter.",
+    "venue": {
+      "name": "DKR-Texas Memorial Stadium",
+      "city": "Austin",
+      "state": "TX"
+    },
+    "homeTeam": {
+      "id": 251,
+      "name": "Texas Longhorns",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 45,
+      "lineScores": [
+        14,
+        17,
+        7,
+        7
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 8,
+      "name": "Arkansas Razorbacks",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 3,
+      "lineScores": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 71.4,
+      "description": "Overcast",
+      "windSpeed": 4.6,
+      "windDirection": 161
+    },
+    "betting": {
+      "spread": -18.5,
+      "overUnder": 46.5,
+      "homeMoneyline": -1500,
+      "awayMoneyline": 850
+    }
+  },
+  {
+    "id": 401856871,
+    "startDate": "2026-11-21T20:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "Fox",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:37) Kneel down by #4 T.Castellanos at BAYLOR25 for loss of 3 yards",
+    "venue": {
+      "name": "McLane Stadium",
+      "city": "Waco",
+      "state": "TX"
+    },
+    "homeTeam": {
+      "id": 239,
+      "name": "Baylor Bears",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 10,
+      "lineScores": [
+        0,
+        7,
+        0,
+        3
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2641,
+      "name": "Texas Tech Red Raiders",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 20,
+      "lineScores": [
+        7,
+        0,
+        7,
+        6
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 72.3,
+      "description": "Cloudy",
+      "windSpeed": 7.5,
+      "windDirection": 170
+    },
+    "betting": {
+      "spread": 5.5,
+      "overUnder": 57.5,
+      "homeMoneyline": 145,
+      "awayMoneyline": -170
+    }
+  },
+  {
+    "id": 401858304,
+    "startDate": "2026-11-21T20:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ACC Network",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:33) Kneel down by #11 C.Bailey at FSU17 for loss of 5 yards",
+    "venue": {
+      "name": "Doak Campbell Stadium",
+      "city": "Tallahassee",
+      "state": "FL"
+    },
+    "homeTeam": {
+      "id": 52,
+      "name": "Florida State Seminoles",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 10,
+      "lineScores": [
+        7,
+        3,
+        0,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 152,
+      "name": "NC State Wolfpack",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 28,
+      "lineScores": [
+        7,
+        0,
+        7,
+        14
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 63,
+      "description": "Overcast",
+      "windSpeed": 3.7,
+      "windDirection": 350
+    },
+    "betting": {
+      "spread": -10.5,
+      "overUnder": 56.5,
+      "homeMoneyline": -355,
+      "awayMoneyline": 280
+    }
+  },
+  {
+    "id": 401858528,
+    "startDate": "2026-11-21T20:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "CBS | ERADM",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": null,
+    "venue": {
+      "name": "Michigan Stadium",
+      "city": "Ann Arbor",
+      "state": "MI"
+    },
+    "homeTeam": {
+      "id": 130,
+      "name": "Michigan Wolverines",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 18,
+      "lineScores": [
+        0,
+        3,
+        0,
+        7,
+        8
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 26,
+      "name": "UCLA Bruins",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 16,
+      "lineScores": [
+        0,
+        3,
+        0,
+        7,
+        6
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 64,
+      "description": "Clear",
+      "windSpeed": 5,
+      "windDirection": 180
+    },
+    "betting": {
+      "spread": 3.5,
+      "overUnder": 36,
+      "homeMoneyline": 176,
+      "awayMoneyline": -215
+    }
+  },
+  {
+    "id": 401858532,
+    "startDate": "2026-11-21T20:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "FS1",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": null,
+    "venue": {
+      "name": "Beaver Stadium",
+      "city": "University Park",
+      "state": "PA"
+    },
+    "homeTeam": {
+      "id": 213,
+      "name": "Penn State Nittany Lions",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 24,
+      "lineScores": [
+        9,
+        7,
+        8,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 164,
+      "name": "Rutgers Scarlet Knights",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 25,
+      "lineScores": [
+        0,
+        10,
+        0,
+        15
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 59.2,
+      "description": "Cloudy",
+      "windSpeed": 0,
+      "windDirection": 0
+    },
+    "betting": {
+      "spread": -25,
+      "overUnder": 48.5,
+      "homeMoneyline": -2200,
+      "awayMoneyline": 1100
+    }
+  },
+  {
+    "id": 401858535,
+    "startDate": "2026-11-21T20:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "Peacock",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "End of OT.",
+    "venue": {
+      "name": "Husky Stadium",
+      "city": "Seattle",
+      "state": "WA"
+    },
+    "homeTeam": {
+      "id": 264,
+      "name": "Washington Huskies",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 27,
+      "lineScores": [
+        14,
+        0,
+        0,
+        10,
+        3
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 84,
+      "name": "Indiana Hoosiers",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 24,
+      "lineScores": [
+        14,
+        0,
+        3,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 44.1,
+      "description": "Cloudy",
+      "windSpeed": 0,
+      "windDirection": 0
+    },
+    "betting": {
+      "spread": 9,
+      "overUnder": 44.5,
+      "homeMoneyline": 255,
+      "awayMoneyline": -310
+    }
+  },
+  {
+    "id": 401861968,
+    "startDate": "2026-11-21T20:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "CBSSN",
+    "neutralSite": false,
+    "conferenceGame": false,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(A. Nelms KICK)",
+    "venue": {
+      "name": "Pratt & Whitney Stadium",
+      "city": "East Hartford",
+      "state": "CT"
+    },
+    "homeTeam": {
+      "id": 41,
+      "name": "UConn Huskies",
+      "conference": "FBS Independents",
+      "classification": "fbs",
+      "points": 29,
+      "lineScores": [
+        14,
+        6,
+        6,
+        3
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 295,
+      "name": "Old Dominion Monarchs",
+      "conference": "Sun Belt",
+      "classification": "fbs",
+      "points": 21,
+      "lineScores": [
+        0,
+        14,
+        0,
+        7
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 59,
+      "description": "Cloudy",
+      "windSpeed": 1.9,
+      "windDirection": 140
+    },
+    "betting": {
+      "spread": -14,
+      "overUnder": 48,
+      "homeMoneyline": -550,
+      "awayMoneyline": 410
+    }
+  },
+  {
+    "id": 401856752,
+    "startDate": "2026-11-21T20:45:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN2",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:22) #29 T.Sandell kickoff 65 yards to the TAMU00, Touchback",
+    "venue": {
+      "name": "Memorial Stadium (Norman, OK)",
+      "city": "Norman",
+      "state": "OK"
+    },
+    "homeTeam": {
+      "id": 201,
+      "name": "Oklahoma Sooners",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 28,
+      "lineScores": [
+        0,
+        7,
+        0,
+        21
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 245,
+      "name": "Texas A&M Aggies",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 7,
+      "lineScores": [
+        0,
+        7,
+        0,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 66.2,
+      "description": "Cloudy",
+      "windSpeed": 7.5,
+      "windDirection": 160
+    },
+    "betting": {
+      "spread": -7,
+      "overUnder": 37,
+      "homeMoneyline": -290,
+      "awayMoneyline": 240
+    }
+  },
+  {
+    "id": 401864543,
+    "startDate": "2026-11-21T21:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "CW",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(01:20) Kneel down by #0 P.Brown at NIU40 for loss of 1 yard",
+    "venue": {
+      "name": "Fargodome",
+      "city": "Fargo",
+      "state": "ND"
+    },
+    "homeTeam": {
+      "id": 2449,
+      "name": "North Dakota State Bison",
+      "conference": "Mountain West",
+      "classification": "fbs",
+      "points": 31,
+      "lineScores": [
+        7,
+        17,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2459,
+      "name": "Northern Illinois Huskies",
+      "conference": "Mountain West",
+      "classification": "fbs",
+      "points": 25,
+      "lineScores": [
+        0,
+        3,
+        8,
+        14
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 42.1,
+      "description": "Overcast",
+      "windSpeed": 7.5,
+      "windDirection": 330
+    },
+    "betting": {
+      "spread": -25,
+      "overUnder": 46.5,
+      "homeMoneyline": -3000,
+      "awayMoneyline": 1300
+    }
+  },
+  {
+    "id": 401869953,
+    "startDate": "2026-11-21T21:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "End of 4th quarter.",
+    "venue": {
+      "name": "Veterans Memorial Stadium (AL)",
+      "city": "Troy",
+      "state": "AL"
+    },
+    "homeTeam": {
+      "id": 2653,
+      "name": "Troy Trojans",
+      "conference": "Sun Belt",
+      "classification": "fbs",
+      "points": 7,
+      "lineScores": [
+        0,
+        0,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 290,
+      "name": "Georgia Southern Eagles",
+      "conference": "Sun Belt",
+      "classification": "fbs",
+      "points": 45,
+      "lineScores": [
+        14,
+        7,
+        3,
+        21
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 62.6,
+      "description": "Fair",
+      "windSpeed": 3.1,
+      "windDirection": 30
+    },
+    "betting": {
+      "spread": 8,
+      "overUnder": 47.5,
+      "homeMoneyline": 260,
+      "awayMoneyline": -320
+    }
+  },
+  {
+    "id": 401869958,
+    "startDate": "2026-11-21T21:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(S. Layous PAT MISSED)",
+    "venue": {
+      "name": "Joan C. Edwards Stadium",
+      "city": "Huntington",
+      "state": "WV"
+    },
+    "homeTeam": {
+      "id": 276,
+      "name": "Marshall Thundering Herd",
+      "conference": "Sun Belt",
+      "classification": "fbs",
+      "points": 28,
+      "lineScores": [
+        0,
+        13,
+        0,
+        15
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2247,
+      "name": "Georgia State Panthers",
+      "conference": "Sun Belt",
+      "classification": "fbs",
+      "points": 27,
+      "lineScores": [
+        14,
+        7,
+        0,
+        6
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 72,
+      "description": "Cloudy",
+      "windSpeed": 3.1,
+      "windDirection": 120
+    },
+    "betting": {
+      "spread": -3,
+      "overUnder": 56.5,
+      "homeMoneyline": -105,
+      "awayMoneyline": -115
+    }
+  },
+  {
+    "id": 401871101,
+    "startDate": "2026-11-21T21:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "End of 4th quarter.",
+    "venue": {
+      "name": "M. M. Roberts Stadium",
+      "city": "Hattiesburg",
+      "state": "MS"
+    },
+    "homeTeam": {
+      "id": 2572,
+      "name": "Southern Miss Golden Eagles",
+      "conference": "Sun Belt",
+      "classification": "fbs",
+      "points": 35,
+      "lineScores": [
+        7,
+        7,
+        15,
+        6
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 6,
+      "name": "South Alabama Jaguars",
+      "conference": "Sun Belt",
+      "classification": "fbs",
+      "points": 40,
+      "lineScores": [
+        13,
+        6,
+        0,
+        21
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 75.7,
+      "description": "Cloudy",
+      "windSpeed": 3.1,
+      "windDirection": 70
+    },
+    "betting": {
+      "spread": 5.5,
+      "overUnder": 65,
+      "homeMoneyline": 180,
+      "awayMoneyline": -220
+    }
+  },
+  {
+    "id": 401860920,
+    "startDate": "2026-11-21T23:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "USA Net",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:35) Kneel down by #17 G.Parkhurst at WSU50 for loss of 2 yards",
+    "venue": {
+      "name": "Bobcat Stadium (TX)",
+      "city": "San Marcos",
+      "state": "TX"
+    },
+    "homeTeam": {
+      "id": 326,
+      "name": "Texas State Bobcats",
+      "conference": "Pac-12",
+      "classification": "fbs",
+      "points": 42,
+      "lineScores": [
+        14,
+        7,
+        7,
+        14
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 265,
+      "name": "Washington State Cougars",
+      "conference": "Pac-12",
+      "classification": "fbs",
+      "points": 14,
+      "lineScores": [
+        7,
+        0,
+        0,
+        7
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 71.1,
+      "description": "Cloudy",
+      "windSpeed": 3.7,
+      "windDirection": 140
+    },
+    "betting": {
+      "spread": -14,
+      "overUnder": 61.5,
+      "homeMoneyline": -430,
+      "awayMoneyline": 330
+    }
+  },
+  {
+    "id": 401858534,
+    "startDate": "2026-11-21T23:15:00.000Z",
+    "startTimeTBD": false,
+    "tv": "BTN",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:38) Kneel down by USC at UMD49 for loss of 1 yard",
+    "venue": {
+      "name": "Los Angeles Memorial Coliseum",
+      "city": "Los Angeles",
+      "state": "CA"
+    },
+    "homeTeam": {
+      "id": 30,
+      "name": "USC Trojans",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 35,
+      "lineScores": [
+        10,
+        3,
+        7,
+        15
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 120,
+      "name": "Maryland Terrapins",
+      "conference": "Big Ten",
+      "classification": "fbs",
+      "points": 21,
+      "lineScores": [
+        0,
+        14,
+        0,
+        7
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 66,
+      "description": "Fair",
+      "windSpeed": 3.6,
+      "windDirection": 280
+    },
+    "betting": {
+      "spread": -19,
+      "overUnder": 57,
+      "homeMoneyline": -900,
+      "awayMoneyline": 600
+    }
+  },
+  {
+    "id": 401856865,
+    "startDate": "2026-11-22T00:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "FS1",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "End of OT.",
+    "venue": {
+      "name": "Bill Snyder Family Stadium",
+      "city": "Manhattan",
+      "state": "KS"
+    },
+    "homeTeam": {
+      "id": 2306,
+      "name": "Kansas State Wildcats",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 28,
+      "lineScores": [
+        0,
+        14,
+        7,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 12,
+      "name": "Arizona Wildcats",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 35,
+      "lineScores": [
+        0,
+        14,
+        3,
+        11,
+        7
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 57,
+      "description": "Heavy Rain",
+      "windSpeed": 0,
+      "windDirection": 0
+    },
+    "betting": {
+      "spread": 10,
+      "overUnder": 54,
+      "homeMoneyline": 280,
+      "awayMoneyline": -355
+    }
+  },
+  {
+    "id": 401858302,
+    "startDate": "2026-11-22T00:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN | Disney+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(01:14) Shotgun #4 M.Fletcher Jr. rush right for 4 yards gain to the VaTech14 (#36 R.Adirika), 1ST DOWN",
+    "venue": {
+      "name": "Hard Rock Stadium",
+      "city": "Miami Gardens",
+      "state": "FL"
+    },
+    "homeTeam": {
+      "id": 2390,
+      "name": "Miami Hurricanes",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 28,
+      "lineScores": [
+        3,
+        11,
+        0,
+        14
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 259,
+      "name": "Virginia Tech Hokies",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 20,
+      "lineScores": [
+        14,
+        3,
+        3,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 77,
+      "description": "Rain Shower",
+      "windSpeed": 4.3,
+      "windDirection": 170
+    },
+    "betting": {
+      "spread": -21.5,
+      "overUnder": 62,
+      "homeMoneyline": -1400,
+      "awayMoneyline": 800
+    }
+  },
+  {
+    "id": 401864544,
+    "startDate": "2026-11-22T00:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "CBSSN",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(Two-Point Conversion failed)",
+    "venue": {
+      "name": "CEFCU Stadium",
+      "city": "San Jose",
+      "state": "CA"
+    },
+    "homeTeam": {
+      "id": 23,
+      "name": "San Jos\u00e9 State Spartans",
+      "conference": "Mountain West",
+      "classification": "fbs",
+      "points": 22,
+      "lineScores": [
+        10,
+        3,
+        0,
+        9
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2439,
+      "name": "UNLV Rebels",
+      "conference": "Mountain West",
+      "classification": "fbs",
+      "points": 24,
+      "lineScores": [
+        7,
+        10,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 57.4,
+      "description": "Cloudy",
+      "windSpeed": 3.7,
+      "windDirection": 190
+    },
+    "betting": {
+      "spread": 6,
+      "overUnder": 48,
+      "homeMoneyline": 185,
+      "awayMoneyline": -225
+    }
+  },
+  {
+    "id": 401869938,
+    "startDate": "2026-11-22T00:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN+",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "End of 4th quarter.",
+    "venue": {
+      "name": "Joe Aillet Stadium",
+      "city": "Ruston",
+      "state": "LA"
+    },
+    "homeTeam": {
+      "id": 2348,
+      "name": "Louisiana Tech Bulldogs",
+      "conference": "Sun Belt",
+      "classification": "fbs",
+      "points": 48,
+      "lineScores": [
+        7,
+        21,
+        7,
+        13
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2032,
+      "name": "Arkansas State Red Wolves",
+      "conference": "Sun Belt",
+      "classification": "fbs",
+      "points": 3,
+      "lineScores": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 70.5,
+      "description": "Clear",
+      "windSpeed": 1.9,
+      "windDirection": 100
+    },
+    "betting": {
+      "spread": -14.5,
+      "overUnder": 54.5,
+      "homeMoneyline": -675,
+      "awayMoneyline": 475
+    }
+  },
+  {
+    "id": 401856751,
+    "startDate": "2026-11-22T00:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "SEC Network",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "End of 4th quarter.",
+    "venue": {
+      "name": "Memorial Stadium",
+      "city": "Columbia",
+      "state": "MO"
+    },
+    "homeTeam": {
+      "id": 142,
+      "name": "Missouri Tigers",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 28,
+      "lineScores": [
+        7,
+        7,
+        14,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 96,
+      "name": "Kentucky Wildcats",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 14,
+      "lineScores": [
+        3,
+        0,
+        3,
+        8
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 67.5,
+      "description": "Fair",
+      "windSpeed": 4.3,
+      "windDirection": 170
+    },
+    "betting": {
+      "spread": -4.5,
+      "overUnder": 49.5,
+      "homeMoneyline": -220,
+      "awayMoneyline": 180
+    }
+  },
+  {
+    "id": 401856753,
+    "startDate": "2026-11-22T00:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ABC",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:27) No Huddle-Shotgun #22 J.Howell rush middle for 9 yards gain to the USC47 (#12 J.Riddle; #23 T.Green)",
+    "venue": {
+      "name": "Williams-Brice Stadium",
+      "city": "Columbia",
+      "state": "SC"
+    },
+    "homeTeam": {
+      "id": 2579,
+      "name": "South Carolina Gamecocks",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 6,
+      "lineScores": [
+        3,
+        3,
+        0,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 61,
+      "name": "Georgia Bulldogs",
+      "conference": "SEC",
+      "classification": "fbs",
+      "points": 34,
+      "lineScores": [
+        3,
+        7,
+        10,
+        14
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 60.1,
+      "description": "Rain",
+      "windSpeed": 3.1,
+      "windDirection": 40
+    },
+    "betting": {
+      "spread": 14.5,
+      "overUnder": 51,
+      "homeMoneyline": 550,
+      "awayMoneyline": -800
+    }
+  },
+  {
+    "id": 401858306,
+    "startDate": "2026-11-22T00:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN2",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:32) Kneel down by Louisville at LOU28 for loss of 1 yard",
+    "venue": {
+      "name": "L&N Federal Credit Union Stadium",
+      "city": "Louisville",
+      "state": "KY"
+    },
+    "homeTeam": {
+      "id": 97,
+      "name": "Louisville Cardinals",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 42,
+      "lineScores": [
+        7,
+        7,
+        14,
+        14
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 221,
+      "name": "Pittsburgh Panthers",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 10,
+      "lineScores": [
+        0,
+        10,
+        0,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 57.2,
+      "description": "Clear",
+      "windSpeed": 0,
+      "windDirection": 0
+    },
+    "betting": {
+      "spread": -11,
+      "overUnder": 50,
+      "homeMoneyline": -550,
+      "awayMoneyline": 410
+    }
+  },
+  {
+    "id": 401858307,
+    "startDate": "2026-11-22T00:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "NBC",
+    "neutralSite": false,
+    "conferenceGame": false,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:35) Kneel down by #13 C.Carr at ND 29 for loss of 1 yard",
+    "venue": {
+      "name": "Notre Dame Stadium",
+      "city": "Notre Dame",
+      "state": "IN"
+    },
+    "homeTeam": {
+      "id": 87,
+      "name": "Notre Dame Fighting Irish",
+      "conference": "FBS Independents",
+      "classification": "fbs",
+      "points": 24,
+      "lineScores": [
+        7,
+        10,
+        7,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2567,
+      "name": "SMU Mustangs",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 3,
+      "lineScores": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 55.2,
+      "description": "Clear",
+      "windSpeed": 4.3,
+      "windDirection": 130
+    },
+    "betting": {
+      "spread": -20.5,
+      "overUnder": 56,
+      "homeMoneyline": -1500,
+      "awayMoneyline": 850
+    }
+  },
+  {
+    "id": 401858308,
+    "startDate": "2026-11-22T00:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ACC Network",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(01:07) No Huddle-Shotgun #5 C.Davis Jr. rush middle for 0 yards to the CAL41 (#16 M.Hurst)",
+    "venue": {
+      "name": "California Memorial Stadium",
+      "city": "Berkeley",
+      "state": "CA"
+    },
+    "homeTeam": {
+      "id": 25,
+      "name": "California Golden Bears",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 28,
+      "lineScores": [
+        0,
+        14,
+        0,
+        14
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 24,
+      "name": "Stanford Cardinal",
+      "conference": "ACC",
+      "classification": "fbs",
+      "points": 44,
+      "lineScores": [
+        7,
+        10,
+        13,
+        14
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 52.7,
+      "description": "Cloudy",
+      "windSpeed": 7.8,
+      "windDirection": 148
+    },
+    "betting": {
+      "spread": 2.5,
+      "overUnder": 55.5,
+      "homeMoneyline": 112,
+      "awayMoneyline": -132
+    }
+  },
+  {
+    "id": 401860918,
+    "startDate": "2026-11-22T00:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "CW",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "End of 4th quarter.",
+    "venue": {
+      "name": "Valley Children's Stadium",
+      "city": "Fresno",
+      "state": "CA"
+    },
+    "homeTeam": {
+      "id": 278,
+      "name": "Fresno State Bulldogs",
+      "conference": "Pac-12",
+      "classification": "fbs",
+      "points": 49,
+      "lineScores": [
+        14,
+        14,
+        14,
+        7
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 36,
+      "name": "Colorado State Rams",
+      "conference": "Pac-12",
+      "classification": "fbs",
+      "points": 42,
+      "lineScores": [
+        14,
+        3,
+        10,
+        15
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 54,
+      "description": "Cloudy",
+      "windSpeed": 3.1,
+      "windDirection": 310
+    },
+    "betting": {
+      "spread": -20,
+      "overUnder": 67.5,
+      "homeMoneyline": -1600,
+      "awayMoneyline": 900
+    }
+  },
+  {
+    "id": 401862836,
+    "startDate": "2026-11-22T01:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPNU",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "Timeout UAB, clock 00:24",
+    "venue": {
+      "name": "Protective Stadium",
+      "city": "Birmingham",
+      "state": "AL"
+    },
+    "homeTeam": {
+      "id": 5,
+      "name": "UAB Blazers",
+      "conference": "American Athletic",
+      "classification": "fbs",
+      "points": 17,
+      "lineScores": [
+        0,
+        14,
+        0,
+        3
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 2636,
+      "name": "UTSA Roadrunners",
+      "conference": "American Athletic",
+      "classification": "fbs",
+      "points": 19,
+      "lineScores": [
+        0,
+        14,
+        3,
+        2
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 57.2,
+      "description": "Fair",
+      "windSpeed": 2.5,
+      "windDirection": 20
+    },
+    "betting": {
+      "spread": 4,
+      "overUnder": 49.5,
+      "homeMoneyline": 190,
+      "awayMoneyline": -230
+    }
+  },
+  {
+    "id": 401856872,
+    "startDate": "2026-11-22T02:00:00.000Z",
+    "startTimeTBD": false,
+    "tv": "Fox",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:29) No Huddle-Shotgun #11 A.Schobel pass incomplete short left to #23 A.Martin thrown to TCU32, TURNOVER ON DOWNS",
+    "venue": {
+      "name": "Amon G. Carter Stadium",
+      "city": "Fort Worth",
+      "state": "TX"
+    },
+    "homeTeam": {
+      "id": 2628,
+      "name": "TCU Horned Frogs",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 17,
+      "lineScores": [
+        0,
+        0,
+        14,
+        3
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 254,
+      "name": "Utah Utes",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 38,
+      "lineScores": [
+        10,
+        7,
+        0,
+        21
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 65.3,
+      "description": "Cloudy",
+      "windSpeed": 5,
+      "windDirection": 150
+    },
+    "betting": {
+      "spread": 8,
+      "overUnder": 46,
+      "homeMoneyline": 200,
+      "awayMoneyline": -240
+    }
+  },
+  {
+    "id": 401860925,
+    "startDate": "2026-11-22T02:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "USA Net",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:03) #96 C.DiLeva field goal attempt from 42 yards GOOD (H: #89 T.Dorje, LS: #64 C.Poulson), clock 00:00",
+    "venue": {
+      "name": "Albertsons Stadium",
+      "city": "Boise",
+      "state": "ID"
+    },
+    "homeTeam": {
+      "id": 68,
+      "name": "Boise State Broncos",
+      "conference": "Pac-12",
+      "classification": "fbs",
+      "points": 20,
+      "lineScores": [
+        0,
+        7,
+        3,
+        10
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 21,
+      "name": "San Diego State Aztecs",
+      "conference": "Pac-12",
+      "classification": "fbs",
+      "points": 22,
+      "lineScores": [
+        0,
+        0,
+        10,
+        12
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 42.6,
+      "description": "Clear",
+      "windSpeed": 4.3,
+      "windDirection": 120
+    },
+    "betting": {
+      "spread": -20.5,
+      "overUnder": 60.5,
+      "homeMoneyline": -900,
+      "awayMoneyline": 600
+    }
+  },
+  {
+    "id": 401856870,
+    "startDate": "2026-11-22T03:15:00.000Z",
+    "startTimeTBD": false,
+    "tv": "ESPN",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:00) #16 S.Keltner field goal attempt from 35 yards GOOD (H: #85 N.Ost, LS: #42 C.Yates), clock 00:00",
+    "venue": {
+      "name": "Mountain America Stadium",
+      "city": "Tempe",
+      "state": "AZ"
+    },
+    "homeTeam": {
+      "id": 9,
+      "name": "Arizona State Sun Devils",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 27,
+      "lineScores": [
+        7,
+        17,
+        0,
+        3,
+        0
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 197,
+      "name": "Oklahoma State Cowboys",
+      "conference": "Big 12",
+      "classification": "fbs",
+      "points": 30,
+      "lineScores": [
+        7,
+        0,
+        10,
+        10,
+        3
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 58.8,
+      "description": "Fair",
+      "windSpeed": 1.9,
+      "windDirection": 260
+    },
+    "betting": {
+      "spread": 3,
+      "overUnder": 61.5,
+      "homeMoneyline": 132,
+      "awayMoneyline": -155
+    }
+  },
+  {
+    "id": 401860919,
+    "startDate": "2026-11-22T03:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "CBSSN",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "Timeout Oregon State, clock 00:41",
+    "venue": {
+      "name": "Reser Stadium",
+      "city": "Corvallis",
+      "state": "OR"
+    },
+    "homeTeam": {
+      "id": 204,
+      "name": "Oregon State Beavers",
+      "conference": "Pac-12",
+      "classification": "fbs",
+      "points": 31,
+      "lineScores": [
+        0,
+        10,
+        7,
+        14
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 328,
+      "name": "Utah State Aggies",
+      "conference": "Pac-12",
+      "classification": "fbs",
+      "points": 24,
+      "lineScores": [
+        7,
+        10,
+        0,
+        7
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 43.2,
+      "description": "Cloudy",
+      "windSpeed": 3.1,
+      "windDirection": 220
+    },
+    "betting": {
+      "spread": -6.5,
+      "overUnder": 51.5,
+      "homeMoneyline": -330,
+      "awayMoneyline": 265
+    }
+  },
+  {
+    "id": 401864541,
+    "startDate": "2026-11-22T03:30:00.000Z",
+    "startTimeTBD": false,
+    "tv": "FS1",
+    "neutralSite": false,
+    "conferenceGame": true,
+    "status": "completed",
+    "period": null,
+    "clock": null,
+    "situation": null,
+    "possession": null,
+    "lastPlay": "(00:50) Kneel down by Nevada at Hawaii35 for loss of 2 yards",
+    "venue": {
+      "name": "Mackay Stadium",
+      "city": "Reno",
+      "state": "NV"
+    },
+    "homeTeam": {
+      "id": 2440,
+      "name": "Nevada Wolf Pack",
+      "conference": "Mountain West",
+      "classification": "fbs",
+      "points": 16,
+      "lineScores": [
+        0,
+        6,
+        7,
+        3
+      ],
+      "winProbability": null
+    },
+    "awayTeam": {
+      "id": 62,
+      "name": "Hawai'i Rainbow Warriors",
+      "conference": "Mountain West",
+      "classification": "fbs",
+      "points": 8,
+      "lineScores": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "winProbability": null
+    },
+    "weather": {
+      "temperature": 34.3,
+      "description": "Cloudy",
+      "windSpeed": 2.5,
+      "windDirection": 350
+    },
+    "betting": {
+      "spread": -7,
+      "overUnder": 40.5,
+      "homeMoneyline": -185,
+      "awayMoneyline": 160
+    }
+  }
+]
